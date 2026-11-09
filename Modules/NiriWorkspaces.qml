@@ -4,7 +4,7 @@ import Quickshell
 import Quickshell.Widgets
 import qs
 import qs.Style
-import qs.Widgets
+import qs.Components
 import qs.Services
 
 BarModuleRectangle {

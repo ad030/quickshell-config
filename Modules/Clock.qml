@@ -3,7 +3,7 @@ import QtQuick.Layouts
 import Quickshell
 import Quickshell.Widgets
 import qs
-import qs.Widgets
+import qs.Components
 import qs.Utilities
 
 BarModuleRectangle {

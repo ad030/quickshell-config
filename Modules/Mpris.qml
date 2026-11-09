@@ -5,7 +5,7 @@ import Quickshell.Services.Mpris
 import Quickshell.Wayland
 import Quickshell.Widgets
 import qs
-import qs.Widgets
+import qs.Components
 import qs.Utilities
 
 BarModuleRectangle {

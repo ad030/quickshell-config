@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Layouts
 import Quickshell.Io
 import Quickshell.Widgets
-import qs.Widgets
+import qs.Components
 
 BarModuleRectangle {
         id: root

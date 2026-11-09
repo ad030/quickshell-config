@@ -4,7 +4,7 @@ import Quickshell
 import Quickshell.Networking
 import Quickshell.Widgets
 import qs
-import qs.Widgets
+import qs.Components
 import qs.Services
 import qs.Utilities
 

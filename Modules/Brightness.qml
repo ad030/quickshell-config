@@ -6,7 +6,7 @@ import Quickshell.Widgets
 import qs
 import qs.Services
 import qs.Utilities
-import qs.Widgets
+import qs.Components
 
 BarModuleRectangle {
         id: root
