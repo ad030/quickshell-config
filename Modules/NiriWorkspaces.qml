@@ -22,7 +22,7 @@ BarModuleRectangle {
                                 required property var modelData
 
                                 // color: modelData.is_focused ? Theme.dark4 : Theme.background
-                                color: modelData.is_focused ? CatppuccinFrappe.overlay0 : CatppuccinFrappe.background
+                                color: modelData.is_focused ? CatppuccinFrappe.surface2 : CatppuccinFrappe.background
 
                                 WrapperMouseArea {
                                         leftMargin: 10;
