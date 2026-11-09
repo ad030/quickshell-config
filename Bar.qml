@@ -1,7 +1,7 @@
 import Quickshell
 import QtQuick.Layouts
 import qs.Modules
-import qs.Widgets
+import qs.Components
 
 Variants {
         model: Quickshell.screens
