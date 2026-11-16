@@ -43,8 +43,9 @@ BarModuleRectangle {
                 onWheel: wheel => {
                         if (!audio) return
                         const step = 0.04
+                        const max_volume = 1
                         if (wheel.angleDelta.y > 0) {
-                                audio.volume = Math.min(1, audio.volume + step)
+                                audio.volume = Math.min(max_volume, audio.volume + step)
                         } else if (wheel.angleDelta.y < 0) {
                                 audio.volume = Math.max(0, audio.volume - step)
                         }
