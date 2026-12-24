@@ -25,8 +25,8 @@ BarModule {
                                 color: modelData.is_focused ? CatppuccinFrappe.surface2 : CatppuccinFrappe.background
 
                                 WrapperMouseArea {
-                                        leftMargin: 10;
-                                        rightMargin: 10;
+                                        leftMargin: 6;
+                                        rightMargin: 6;
                                         topMargin: 2;
                                         bottomMargin: 2;
 

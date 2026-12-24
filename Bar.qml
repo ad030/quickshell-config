@@ -28,15 +28,13 @@ Variants {
                         right: true
                 }
 
-                implicitHeight: 36
+                implicitHeight: 32
 
                 // left modules
 
                 BarRectangle {
                         anchors.fill: parent
                         resizeChild: true
-
-                        margin: 6
 
                         Item {
                                 RowLayout {

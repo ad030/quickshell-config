@@ -8,7 +8,9 @@ WrapperRectangle {
         border.color: CatppuccinFrappe.foreground
         border.width: 1
 
-        margin: 6
+        // margin: 6
+        topMargin: 6
+        bottomMargin: 6
 
         implicitHeight: 36
 
