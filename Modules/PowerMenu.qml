@@ -7,8 +7,6 @@ import qs.Components
 PopupRectangle {
         id: root
 
-        implicitHeight: undefined // don't want default height of 40
-
         property var inhibitor // IdleInhibitor to enable/disable
 
         // power menu items and actions to do when clicked
@@ -40,7 +38,7 @@ PopupRectangle {
         }
 
         ColumnLayout {
-                spacing: 2
+                spacing: 3
 
                 Repeater {
                         model: root.items

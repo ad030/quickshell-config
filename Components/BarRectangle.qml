@@ -10,7 +10,7 @@ WrapperRectangle {
 
         margin: 6
 
-        implicitHeight: 42
+        implicitHeight: 36
 
         resizeChild: false
 }

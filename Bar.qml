@@ -28,7 +28,7 @@ Variants {
                         right: true
                 }
 
-                implicitHeight: 42
+                implicitHeight: 36
 
                 // left modules
 

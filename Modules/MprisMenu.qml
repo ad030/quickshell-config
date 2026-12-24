@@ -9,7 +9,9 @@ PopupRectangle {
 
         // implicitHeight: undefined // don't want default height of 40
 
-        property var player // player to play/pause/skip
+        // resizeChild: false
+
+        property var player;
 
         // power menu items and actions to do when clicked
         property var items: [
@@ -40,25 +42,25 @@ PopupRectangle {
                 { 
                         // add gap in menu
                         icon: " ",
-                        action: { }
+                        action: () => { }
                 },
                 {
                         icon: player?.loopState == MprisLoopState.Track ? "repeat_one_on" : 
-                                (player?.loopState == MprisLoopState.Playlist ? "repeat_on" : "repeat"),
+                        (player?.loopState == MprisLoopState.Playlist ? "repeat_on" : "repeat"),
                         action: () => {
                                 if (player && player.canControl && player.loopSupported) { 
                                         switch(player.loopState) {
                                                 case MprisLoopState.None:
-                                                        player.loopState = MprisLoopState.Playlist;
-                                                        break;
+                                                player.loopState = MprisLoopState.Playlist;
+                                                break;
                                                 case MprisLoopState.Playlist:
-                                                        player.loopState = MprisLoopState.Track;
-                                                        break;
+                                                player.loopState = MprisLoopState.Track;
+                                                break;
                                                 case MprisLoopState.Track:
-                                                        player.loopState = MprisLoopState.None;
-                                                        break;
+                                                player.loopState = MprisLoopState.None;
+                                                break;
                                                 default:
-                                                        break;
+                                                break;
                                         }
                                 }
                         }
@@ -73,18 +75,30 @@ PopupRectangle {
                 },
         ]
 
-        RowLayout {
-                spacing: 4
+        ColumnLayout {
+                spacing: 3
 
-                Repeater {
-                        model: root.items
-                        WrapperMouseArea {
-                                required property var modelData
+                MprisText { 
+                        Layout.alignment: Qt.AlignHCenter
+                        player: root.player
+                }
 
-                                BarIconText {
-                                        text: modelData.icon
+                RowLayout {
+                        spacing: 4
+                        Layout.alignment: Qt.AlignHCenter
+
+                        uniformCellSizes: true
+
+                        Repeater {
+                                model: root.items
+                                WrapperMouseArea {
+                                        required property var modelData
+
+                                        BarIconText {
+                                                text: modelData.icon
+                                        }
+                                        onClicked: mouse => modelData.action(mouse)
                                 }
-                                onClicked: mouse => modelData.action(mouse)
                         }
                 }
         }

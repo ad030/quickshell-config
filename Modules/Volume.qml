@@ -99,8 +99,6 @@ BarModule {
                 PopupRectangle {
                         id: contents
 
-                        border.width: 1
-
                         BarText {
                                 text: audio ? (audio.muted ? volumePercent + " (Muted)" : volumePercent) : "--%"
                         }

@@ -80,10 +80,8 @@ BarModule {
                 PopupRectangle {
                         id: contents
 
-                        implicitHeight: undefined
-
                         ColumnLayout {
-                                spacing: 2
+                                spacing: 3
 
                                 BarText {
                                         text: NetworkingService.connectedNetwork ? NetworkingService.connectedNetwork.name : "Disconnected"
