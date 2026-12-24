@@ -6,7 +6,7 @@ import qs
 import qs.Components
 import qs.Utilities
 
-BarModuleRectangle {
+BarModule {
         id: root
 
         SystemClock {
@@ -19,7 +19,7 @@ BarModuleRectangle {
                         text: Qt.formatDateTime(clock.date, "yyyy-MM-dd hh:mm")
                 }
 
-                anchors.fill: parent
+                // anchors.fill: parent
                 resizeChild: false
 
                 // hoverEnabled: true
@@ -59,12 +59,11 @@ BarModuleRectangle {
                 anchor.item: root
                 anchor.edges: Edges.Bottom
                 anchor.gravity: Edges.Bottom
-                anchor.margins.bottom: -4
 
                 implicitHeight: Math.ceil(contents.implicitHeight)
                 implicitWidth: Math.ceil(contents.implicitWidth)
 
-                BarModuleRectangle {
+                PopupRectangle {
                         id: contents
                         BarText {
                                 text: Qt.formatDateTime(clock.date, "dddd, MMMM d t")

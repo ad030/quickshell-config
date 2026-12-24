@@ -7,7 +7,7 @@ import qs
 import qs.Components
 import qs.Utilities
 
-BarModuleRectangle {
+BarModule {
         id: root
 
         implicitWidth: root.implicitHeight;
@@ -64,7 +64,7 @@ BarModuleRectangle {
                 anchor.item: root;
                 anchor.edges: Edges.Bottom | Edges.Right
                 anchor.gravity: Edges.Bottom | Edges.Left
-                anchor.margins.bottom: -4; // increase gap between button and menu
+                // anchor.margins.bottom: -4; // increase gap between button and menu
 
                 PowerMenu {
                         id: menu

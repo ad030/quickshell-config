@@ -8,7 +8,7 @@ import qs
 import qs.Components
 import qs.Utilities
 
-BarModuleRectangle {
+BarModule {
         id: root
 
         property var player: {
@@ -38,7 +38,9 @@ BarModuleRectangle {
 
         WrapperMouseArea {
                 RowLayout {
-                        spacing: root.leftMargin // use margin size for gap between icon and text
+                        spacing: 12
+                        // spacing: root.leftMargin // use margin size for gap between icon and text
+                        
                         BarIconText {
                                 text: icon
                         }
@@ -142,7 +144,6 @@ BarModuleRectangle {
 
                 anchor.edges: Edges.Bottom
                 anchor.gravity: Edges.Bottom
-                anchor.margins.bottom: -4
 
                 MprisMenu {
                         id: menu

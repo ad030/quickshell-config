@@ -4,7 +4,7 @@ import Quickshell.Io
 import Quickshell.Widgets
 import qs.Components
 
-BarModuleRectangle {
+PopupRectangle {
         id: root
 
         implicitHeight: undefined // don't want default height of 40

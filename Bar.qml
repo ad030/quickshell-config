@@ -1,4 +1,5 @@
 import Quickshell
+import QtQuick
 import QtQuick.Layouts
 import qs.Modules
 import qs.Components
@@ -12,12 +13,12 @@ Variants {
                 required property var modelData
                 screen: modelData
 
-                margins {
-                        right: 2; 
-                        bottom: 2; 
-                        top: 2; 
-                        left: 2;
-                }
+                // margins {
+                //         right: 0; 
+                //         bottom: 2; 
+                //         top: 0; 
+                //         left: 0;
+                // }
 
                 color: "transparent"
 
@@ -30,35 +31,69 @@ Variants {
                 implicitHeight: 42
 
                 // left modules
-                RowLayout {
-                        anchors.left: parent.left
-                        spacing: 4;
-                        NiriWorkspaces {
-                                screen: modelData
+
+                BarRectangle {
+                        anchors.fill: parent
+                        resizeChild: true
+
+                        margin: 6
+
+                        Item {
+                                RowLayout {
+                                        anchors.left: parent.left
+                                        anchors.verticalCenter: parent.verticalCenter
+
+                                        spacing: 4;
+                                        NiriWorkspaces {
+                                                screen: modelData
+                                        }
+                                }
+
+                                // centre modules
+                                RowLayout {
+                                        anchors.centerIn: parent
+                                        anchors.verticalCenter: parent.verticalCenter
+                                        spacing: 4;
+                                }
+
+                                // right modules
+                                RowLayout {
+                                        anchors.right: parent.right
+                                        anchors.verticalCenter: parent.verticalCenter
+                                        spacing: 4;
+
+                                        Separator { }
+                                        Mpris { }
+
+                                        Separator { 
+                                                visible: brightness.visible
+                                        }
+                                        Brightness { 
+                                                id: brightness
+                                        }
+
+                                        Separator { }
+                                        Volume { }
+
+                                        Separator { }
+                                        Network { }
+                                        
+                                        Separator { 
+                                                visible: battery.visible
+                                        }
+                                        Battery { 
+                                                id: battery
+                                        }
+
+                                        Separator { }
+                                        Clock { }
+
+                                        Separator { }
+                                        PowerButton {
+                                                inhibitorTarget: barRoot
+                                        }
+                                }
                         }
                 }
-
-                // centre modules
-                RowLayout {
-                        anchors.centerIn: parent
-                        spacing: 4;
-                }
-
-                // right modules
-                RowLayout {
-                        anchors.right: parent.right
-                        spacing: 4;
-
-                        Mpris { }
-                        Brightness { }
-                        Volume { }
-                        Network { }
-                        Battery { }
-                        Clock { }
-                        PowerButton {
-                                inhibitorTarget: barRoot
-                        }
-                }
-
         }
 }

@@ -7,7 +7,7 @@ import qs
 import qs.Components
 import qs.Utilities
 
-BarModuleRectangle {
+BarModule {
         id: root
 
         readonly property var battery: UPower.displayDevice;
@@ -68,12 +68,11 @@ BarModuleRectangle {
                 anchor.item: root
                 anchor.edges: Edges.Bottom
                 anchor.gravity: Edges.Bottom
-                anchor.margins.bottom: -4
 
                 implicitHeight: Math.ceil(contents.implicitHeight)
                 implicitWidth: Math.ceil(contents.implicitWidth)
 
-                BarModuleRectangle {
+                PopupRectangle {
                         id: contents
                         BarText {
                                 text: Math.round(battery.percentage * 100) + "%"; 

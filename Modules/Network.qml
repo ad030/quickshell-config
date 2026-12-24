@@ -8,7 +8,7 @@ import qs.Components
 import qs.Services
 import qs.Utilities
 
-BarModuleRectangle {
+BarModule {
         id: root
 
         implicitWidth: root.implicitHeight
@@ -76,9 +76,8 @@ BarModuleRectangle {
 
                 anchor.edges: Edges.Bottom
                 anchor.gravity: Edges.Bottom
-                anchor.margins.bottom: -4
 
-                BarModuleRectangle {
+                PopupRectangle {
                         id: contents
 
                         implicitHeight: undefined

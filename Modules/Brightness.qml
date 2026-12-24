@@ -8,7 +8,7 @@ import qs.Services
 import qs.Utilities
 import qs.Components
 
-BarModuleRectangle {
+BarModule {
         id: root
 
         visible: BrightnessService.hasBacklightDevice
@@ -70,12 +70,12 @@ BarModuleRectangle {
                 anchor.item: root
                 anchor.edges: Edges.Bottom
                 anchor.gravity: Edges.Bottom
-                anchor.margins.bottom: -4
+                // anchor.margins.bottom: -4
 
                 implicitHeight: Math.ceil(contents.implicitHeight)
                 implicitWidth: Math.ceil(contents.implicitWidth)
 
-                BarModuleRectangle {
+                PopupRectangle {
                         id: contents
                         BarText {
                                 text: BrightnessService.hasBacklightDevice ? Math.round(BrightnessService.currentBrightnessPercent * 100) + "%" : "--%"
