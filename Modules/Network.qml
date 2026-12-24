@@ -74,6 +74,7 @@ BarModule {
 
                 anchor.edges: Edges.Bottom
                 anchor.gravity: Edges.Bottom
+                anchor.adjustment: PopupAdjustment.Slide
 
                 PopupRectangle {
                         id: contents

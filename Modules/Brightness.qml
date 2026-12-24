@@ -68,8 +68,9 @@ BarModule {
                 grabFocus: true
 
                 anchor.item: root
-                anchor.edges: Edges.Bottom
+                anchor.edges: Edges.Bottom 
                 anchor.gravity: Edges.Bottom
+                anchor.adjustment: PopupAdjustment.Slide
                 // anchor.margins.bottom: -4
 
                 implicitHeight: Math.ceil(contents.implicitHeight)

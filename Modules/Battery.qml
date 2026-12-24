@@ -66,6 +66,7 @@ BarModule {
                 anchor.item: root
                 anchor.edges: Edges.Bottom
                 anchor.gravity: Edges.Bottom
+                anchor.adjustment: PopupAdjustment.Slide
 
                 implicitHeight: Math.ceil(contents.implicitHeight)
                 implicitWidth: Math.ceil(contents.implicitWidth)

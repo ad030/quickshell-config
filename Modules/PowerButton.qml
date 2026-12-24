@@ -48,8 +48,12 @@ BarModule {
                 implicitHeight: Math.ceil(menu.implicitHeight)
 
                 anchor.item: root;
-                anchor.edges: Edges.Bottom | Edges.Right
-                anchor.gravity: Edges.Bottom | Edges.Left
+                anchor.edges: Edges.Bottom 
+                anchor.gravity: Edges.Bottom
+                anchor.adjustment: PopupAdjustment.Slide
+
+                // anchor.edges: Edges.Bottom | Edges.Right
+                // anchor.gravity: Edges.Bottom | Edges.Left
                 // anchor.margins.bottom: -4; // increase gap between button and menu
 
                 PowerMenu {
