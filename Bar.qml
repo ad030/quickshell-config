@@ -13,12 +13,12 @@ Variants {
                 required property var modelData
                 screen: modelData
 
-                // margins {
-                //         right: 0; 
-                //         bottom: 2; 
-                //         top: 0; 
-                //         left: 0;
-                // }
+                margins {
+                        right: 1
+                        bottom: 1 
+                        top: 1 
+                        left: 1
+                }
 
                 color: "transparent"
 
