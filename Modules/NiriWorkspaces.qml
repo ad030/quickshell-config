@@ -7,7 +7,7 @@ import qs.Style
 import qs.Components
 import qs.Services
 
-BarModuleRectangle {
+BarModule {
         required property ShellScreen screen
 
         RowLayout {

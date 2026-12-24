@@ -8,10 +8,8 @@ import qs.Components
 import qs.Services
 import qs.Utilities
 
-BarModuleRectangle {
+BarModule {
         id: root
-
-        implicitWidth: root.implicitHeight
 
         readonly property string wifiIcon: wifiStrength ? (
                 wifiStrength < 0.33 ? "wifi_1_bar" :
@@ -76,15 +74,12 @@ BarModuleRectangle {
 
                 anchor.edges: Edges.Bottom
                 anchor.gravity: Edges.Bottom
-                anchor.margins.bottom: -4
 
-                BarModuleRectangle {
+                PopupRectangle {
                         id: contents
 
-                        implicitHeight: undefined
-
                         ColumnLayout {
-                                spacing: 2
+                                spacing: 3
 
                                 BarText {
                                         text: NetworkingService.connectedNetwork ? NetworkingService.connectedNetwork.name : "Disconnected"

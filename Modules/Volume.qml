@@ -7,10 +7,8 @@ import qs
 import qs.Components
 import qs.Utilities
 
-BarModuleRectangle {
+BarModule {
         id: root
-
-        implicitWidth: root.implicitHeight
 
         readonly property var sink: Pipewire.defaultAudioSink
         readonly property var audio: sink?.audio
@@ -94,12 +92,10 @@ BarModuleRectangle {
 
                 anchor.edges: Edges.Bottom
                 anchor.gravity: Edges.Bottom
-                anchor.margins.bottom: -4
+                // anchor.margins.bottom: -4
 
-                BarModuleRectangle {
+                PopupRectangle {
                         id: contents
-
-                        border.width: 1
 
                         BarText {
                                 text: audio ? (audio.muted ? volumePercent + " (Muted)" : volumePercent) : "--%"

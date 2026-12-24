@@ -7,33 +7,27 @@ import qs
 import qs.Components
 import qs.Utilities
 
-BarModuleRectangle {
+BarModule {
         id: root
 
-        implicitWidth: root.implicitHeight;
-
-        leftMargin: 0;
-        rightMargin: 0;
-        topMargin: 0;
-        bottomMargin: 0;
-
-        resizeChild: true;
+        margin: 0
 
         // target status bar popupwindow as window for idle inhibitor
         property var inhibitorTarget
 
-
         WrapperMouseArea {
-                Image {
-                        source: "../nixos.svg"
-                        fillMode: Image.PreserveAspectFit
-                        sourceSize.width: 1024
-                        sourceSize.height: 1024
-                }
-
                 anchors.fill: parent
-                resizeChild: true // needed for the svg icon to not be huge
+                resizeChild: false
 
+                // BarIconText {
+                //         text: "power_settings_new"
+                // }
+
+                IconImage {
+                        source: Qt.resolvedUrl("../nixos.svg")
+                        implicitSize: 32
+                }
+                
                 onClicked: mouse => {
                         if (popup.visible) {
                                 PopupSingleton.close(popup)
@@ -41,14 +35,6 @@ BarModuleRectangle {
                                 PopupSingleton.open(popup)
                         }
                 };
-
-                // change button color on click
-                // onPressed: {
-                //         root.color = Theme.dark0
-                // }
-                // onReleased: {
-                //         root.color = Theme.background
-                // }
         }
 
         PopupWindow {
@@ -64,7 +50,7 @@ BarModuleRectangle {
                 anchor.item: root;
                 anchor.edges: Edges.Bottom | Edges.Right
                 anchor.gravity: Edges.Bottom | Edges.Left
-                anchor.margins.bottom: -4; // increase gap between button and menu
+                // anchor.margins.bottom: -4; // increase gap between button and menu
 
                 PowerMenu {
                         id: menu
