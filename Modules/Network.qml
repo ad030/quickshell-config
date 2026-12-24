@@ -11,8 +11,6 @@ import qs.Utilities
 BarModule {
         id: root
 
-        implicitWidth: root.implicitHeight
-
         readonly property string wifiIcon: wifiStrength ? (
                 wifiStrength < 0.33 ? "wifi_1_bar" :
                 wifiStrength < 0.66 ? "wifi_2_bar" : "wifi")

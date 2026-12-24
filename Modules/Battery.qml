@@ -22,8 +22,6 @@ BarModule {
                 battery.percentage > 0.10 ? "battery_android_frame_1" : "battery_android_alert"
         );
 
-        implicitWidth: root.implicitHeight
-
         visible: battery.isLaptopBattery;
 
         WrapperMouseArea {

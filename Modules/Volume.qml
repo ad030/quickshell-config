@@ -10,8 +10,6 @@ import qs.Utilities
 BarModule {
         id: root
 
-        implicitWidth: root.implicitHeight
-
         readonly property var sink: Pipewire.defaultAudioSink
         readonly property var audio: sink?.audio
 
