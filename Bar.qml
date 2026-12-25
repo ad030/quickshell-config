@@ -41,8 +41,13 @@ Variants {
                                 RowLayout {
                                         anchors.left: parent.left
                                         anchors.verticalCenter: parent.verticalCenter
-
                                         spacing: 4;
+
+                                        PowerButton {
+                                                inhibitorTarget: barRoot
+                                        }
+                                        Separator { }
+
                                         NiriWorkspaces {
                                                 screen: modelData
                                         }
@@ -91,11 +96,6 @@ Variants {
 
                                         Separator { }
                                         Clock { }
-
-                                        Separator { }
-                                        PowerButton {
-                                                inhibitorTarget: barRoot
-                                        }
                                 }
                         }
                 }

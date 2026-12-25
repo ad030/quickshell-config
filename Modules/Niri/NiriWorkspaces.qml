@@ -21,14 +21,15 @@ BarModule {
 
                                 required property var modelData
 
-                                // color: modelData.is_focused ? Theme.dark4 : Theme.background
                                 color: modelData.is_focused ? CatppuccinFrappe.surface2 : CatppuccinFrappe.background
+                                border.color: CatppuccinFrappe.surface1
+                                border.width: 1
 
                                 WrapperMouseArea {
-                                        leftMargin: 6;
-                                        rightMargin: 6;
-                                        topMargin: 2;
-                                        bottomMargin: 2;
+                                        leftMargin: 5
+                                        rightMargin: 5
+                                        topMargin: 2
+                                        bottomMargin: 2
 
                                         BarText {
                                                 text: modelData.idx

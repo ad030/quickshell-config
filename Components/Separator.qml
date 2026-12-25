@@ -3,9 +3,9 @@ import QtQuick
 import QtQuick.Layouts
 import qs.Style
 
-// WrapperItem {
-//         // resizeChild: false
+WrapperItem {
+        implicitWidth: 1
         BarText {
                 text: "|"
         }
-// }
+}
