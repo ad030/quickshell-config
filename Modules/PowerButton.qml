@@ -48,8 +48,8 @@ BarModule {
                 implicitHeight: Math.ceil(menu.implicitHeight)
 
                 anchor.item: root;
-                anchor.edges: Edges.Bottom 
-                anchor.gravity: Edges.Bottom
+                anchor.edges: Edges.Bottom | Edges.Right
+                anchor.gravity: Edges.Bottom | Edges.Left
                 anchor.adjustment: PopupAdjustment.Slide
 
                 // anchor.edges: Edges.Bottom | Edges.Right

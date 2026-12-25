@@ -2,6 +2,7 @@ import Quickshell
 import QtQuick
 import QtQuick.Layouts
 import qs.Modules
+import qs.Modules.Niri
 import qs.Components
 
 Variants {
@@ -52,6 +53,11 @@ Variants {
                                         anchors.centerIn: parent
                                         anchors.verticalCenter: parent.verticalCenter
                                         spacing: 4;
+
+                                        NiriTitle { 
+                                                screen: modelData
+                                                Layout.maximumWidth: 400
+                                        }
                                 }
 
                                 // right modules
