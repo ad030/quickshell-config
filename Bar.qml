@@ -54,10 +54,10 @@ Variants {
                                         anchors.verticalCenter: parent.verticalCenter
                                         spacing: 4;
 
-                                        NiriTitle { 
-                                                screen: modelData
-                                                Layout.maximumWidth: 400
-                                        }
+                                        // NiriTitle { 
+                                        //         screen: modelData
+                                        //         Layout.maximumWidth: 400
+                                        // }
                                 }
 
                                 // right modules
